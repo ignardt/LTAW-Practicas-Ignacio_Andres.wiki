@@ -1,9 +1,8 @@
-
-***
-
-https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/wiki/P%C3%A1gina-Principal
+[Página principal](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/wiki/P%C3%A1gina-Principal)
 
 ## Documentación
+
+***
 
 * Práctica 1
 * Práctica 2
