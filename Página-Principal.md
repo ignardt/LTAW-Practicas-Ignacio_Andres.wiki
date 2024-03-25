@@ -1,1 +1,1 @@
-# Bienvenido a mi wiki de las Prácticas de LATW
+# Bienvenido a mi wiki de LATW
