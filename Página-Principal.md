@@ -8,7 +8,7 @@
 * Licencia
 ***
 ## CV
-* __Nombre__: Ignacio Andrés Rodríguez de Trío
+* _Nombre_: Ignacio Andrés Rodríguez de Trío
 * Formación:
   * Bachillerato científico Colegio Los Robles
   * GISAM Universidad Rey Juan Carlos (2019-actualidad)
