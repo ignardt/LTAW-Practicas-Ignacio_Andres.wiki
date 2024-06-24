@@ -8,14 +8,14 @@
 * Licencia
 ***
 ## CV
-* _Nombre_: Ignacio Andrés Rodríguez de Trío
-* Formación:
-  * Bachillerato científico Colegio Los Robles
-  * GISAM Universidad Rey Juan Carlos (2019-actualidad)
-  * Erasmus+ Universidad Politécnica de Lodz (Polonia) (2023-2024)
-* Idiomas:
-  * Español
-  * Inglés C1
+* **Nombre:** _Ignacio Andrés Rodríguez de Trío_
+* **Formación:**
+  * _Bachillerato científico Colegio Los Robles_
+  * _GISAM Universidad Rey Juan Carlos (2019-actualidad)_
+  * _Erasmus+ Universidad Politécnica de Lodz (Polonia) (2023-2024)_
+* **Idiomas:**
+  * _Español_
+  * _Inglés C1_
 ***
 ## Descripción técnica
 
