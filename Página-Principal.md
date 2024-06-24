@@ -54,3 +54,4 @@
 ***
 <a name="Licencia"></a>
 ## Licencia
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P0/licencia.png)
