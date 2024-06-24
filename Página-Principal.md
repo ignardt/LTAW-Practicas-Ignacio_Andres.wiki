@@ -5,7 +5,7 @@
 
 * [CV](#CV)
 
-* [Descripción técnica](#Descripción técnica)
+* [Descripción técnica](#Descripcion tecnica)
 
 * [Enlaces](#Enlaces)
 
@@ -35,7 +35,7 @@
 
   * _Inglés C1_
 ***
-<a name="Descripción técnica"></a>
+<a name="Descripcion tecnica"></a>
 ## Descripción técnica
 
 |       CPU       |           GPU           |     SO     |  RAM  | 
