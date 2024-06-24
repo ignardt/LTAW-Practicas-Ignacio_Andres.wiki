@@ -7,3 +7,7 @@
 * Enlaces
 * Licencia
 ***
+## CV
+* Nombre: Ignacio Andrés Rodríguez de Trío
+* Formación:
+> Bachillerato científico Colegio Los Robles
