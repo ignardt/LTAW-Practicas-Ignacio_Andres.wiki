@@ -3,11 +3,11 @@
 
 ## ÍNDICE 
 
-* [CV](#CV)
+* [Manual de usuario](#1)
 
-* [Descripción técnica](#DT)
+* [Funcionamiento](#DT)
 
-* [Enlaces](#Enlaces)
+* [Mejoras](#Enlaces)
 
 * [Licencia](#Licencia)
 ***
