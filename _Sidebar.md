@@ -2,7 +2,7 @@
 
 ## Documentación
 
-* Práctica 1
+* [Práctica 1](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/wiki/Pr%C3%A1ctica-1)
 
 * Práctica 2
 
