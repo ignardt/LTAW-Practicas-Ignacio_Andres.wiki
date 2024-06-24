@@ -5,11 +5,11 @@
 
 * [CV](#CV)
 
-* Descripción técnica
+* [Descripción técnica](#Descripción técnica)
 
-* Enlaces
+* [Enlaces](#Enlaces)
 
-* Licencia
+* [Licencia](#Licencia)
 ***
 <a name="CV"></a> 
 ## CV
@@ -35,6 +35,7 @@
 
   * _Inglés C1_
 ***
+<a name="Descripción técnica"></a>
 ## Descripción técnica
 
 |       CPU       |           GPU           |     SO     |  RAM  | 
@@ -44,10 +45,12 @@
 
 
 ***
+<a name="Enlaces"></a>
 ## Enlaces
 
 * [Universidad Rey Juan Carlos](https://www.urjc.es/)
 
 * [Laboratorios EIF](https://labs.eif.urjc.es/)
 ***
+<a name="Licencia"></a>
 ## Licencia
