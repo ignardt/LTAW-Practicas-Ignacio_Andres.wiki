@@ -3,7 +3,7 @@
 
 ## ÍNDICE DE CONTENIDO
 
-* CV
+* [CV](#CV)
 
 * Descripción técnica
 
@@ -11,7 +11,7 @@
 
 * Licencia
 ***
-## CV
+<a name="CV"></a> ## CV
 * **Nombre:** _Ignacio Andrés Rodríguez de Trío_
 
 * **Contacto:**
@@ -35,6 +35,12 @@
   * _Inglés C1_
 ***
 ## Descripción técnica
+
+|       CPU       |           GPU           |     SO     |  RAM  | 
+|-----------------|-------------------------|------------|-------| 
+| Intel i5-11600k | NVIDIA GeForce RTX 2060 | Windows 10 | 32 GB | 
+
+
 
 ***
 ## Enlaces
