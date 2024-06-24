@@ -14,6 +14,11 @@
 ## CV
 * **Nombre:** _Ignacio Andrés Rodríguez de Trío_
 
+* **Contacto:**
+
+  * Correo: i.andres.2019@alumnos.urjc.es
+
+  * [Perfil de Github](https://github.com/ignardt)
 * **Formación:**
 
   * _Bachillerato científico Colegio Los Robles_
