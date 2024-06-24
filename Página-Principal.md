@@ -39,5 +39,8 @@
 ***
 ## Enlaces
 
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
 
+* [Laboratorios EIF](https://labs.eif.urjc.es/)
 ***
+## Licencia
