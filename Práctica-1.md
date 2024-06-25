@@ -62,3 +62,8 @@ Para poner en marcha la aplicación, sigue estos pasos:
 2. Descarga el contenido de la carpeta [P1](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P1) del repositorio 
 3. Abre un terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
 4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
+***
+<a name="5"></a>
+# Mejora
+
+He añadido el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
