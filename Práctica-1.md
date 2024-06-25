@@ -49,4 +49,5 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
 ## Front-end
 
 Este front-end permite a los usuarios navegar visualmente por la página principal (`index.html`) de la tienda donde encontramos el logo de la misma en la parte superior y los tres productos que hay en venta. Si pulsamos sobre cualquier producto nos permitirá acceder a una página más detallada sobre este que contiene información sobre el vinilo como el nombre, artista, género, canciones y precio. 
+
 Todas las páginas de los próductos cuenta con un archivo CSS común (`producto.css`) para mantener la misma estética en toda la página. Dentro de las páginas dedicadas a cada producto se puede volver a la página principal pulsando el logo de la tienda que se encuentra en la parte superior.
