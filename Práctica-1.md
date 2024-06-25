@@ -5,6 +5,10 @@
 
 * [Manual de usuario](#1)
 
+  * [Servidor Web](#2)
+
+  * [Front-end](#3)
+
 * [Funcionamiento](#DT)
 
 * [Mejoras](#Enlaces)
@@ -15,7 +19,7 @@
 # Manual de usuario
 
 El objetivo de la práctica es realizar una aplicación web de una tienda online, en mi caso Rhythm Records que es una tienda de vinilos clásicos. La práctica cuenta con una interfaz visible al usuario (front-end), y un servidor web (back-end)
-
+<a name="2"></a>
 ## Servidor Web
 
 ###  Servidor HTTP Básico
@@ -41,5 +45,7 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
 
 ###  Registro de Actividades en la Consola
 - Registra éxitos (`200 OK`) y errores (`404 Not Found`, `500 Internal Server Error`) en la consola para facilitar la monitorización y el diagnóstico de problemas.
-
+<a name="3"></a>
 ## Front-end
+
+Este front-end permite a los usuarios navegar visualmente por la página principal (`index.html`) de la tienda donde encontramos el logo de la misma en la parte superior y los tres productos que hay en venta. Si pulsamos sobre cualquier producto nos permitirá acceder a una página más detallada sobre este que contiene información sobre el vinilo como el nombre, artista, género, canciones y precio. Todas las páginas de los próductos cuenta con un archivo CSS común (`producto.css`) para mantener la misma estética en toda la página. Dentro de las páginas dedicadas a cada producto se puede volver a la página principal pulsando el logo de la tienda que se encuentra en la parte superior.
