@@ -45,6 +45,7 @@ He implementado un botón para iniciar sesión en la esquina superior izquierda 
   * **Contraseña**: 1234
 
 Si el usuario o la contraseña no son válidos aparecerá un mensaje de error. Por último, una vez que hayamos iniciado sesión también aparecerá un botón para cerrarla.
+
 ![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-login.gif)
 <a name="3"></a>
 ## Búsqueda con autocompletado
