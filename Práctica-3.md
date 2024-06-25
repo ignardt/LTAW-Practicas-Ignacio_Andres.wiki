@@ -58,24 +58,29 @@ Al cargar la página nos aparece un formulario para introducir el nombre de usua
 Para poner en marcha la aplicación, sigue estos pasos:
 
 1. Instala `node.js` en tu ordenador.
-2. Descarga el contenido de la carpeta [P2](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P2) del repositorio 
-3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
-4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
+2. Descarga el contenido de la carpeta [P3](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P3) del repositorio 
+3. Abre una terminal en la carpeta descargada y ejecutar los siguientes comandos:
+
+     * `npm install`
+     * `npm i express`
+     * `npm i http`
+     * `npm i socket.io`
+
+4. Iniciar el servidor ejecutando `node server.js`.
+5. Abrir el navegador y acceder a `http://localhost:9090`.
 ***
 <a name="7"></a>
 # Mejoras
 
-* **Contraseña**: como ya hemos visto en la explicación de la función de Login, a parte de introducir el nombre de usuario para iniciar sesión también es necesario introducir su contraseña correspondiente para que el inicio de sesión de realice con éxito.
+* **Sonido**: cuando recibas un mensaje se emitirá un sonido de notificación.
 
-* **Control de Stock**: he añadido un control de stock para que no puedas añadir un producto al carrito si su stock es de 0.
+* **Nicknames**: antes de entrar al chat podrás elegir el nombre de usuario que quieres tener.
 
-![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-stock.gif)
+* **Usuarios conectados**: en la parte izquierda de la pantalla se muestra una lista de todos los usuarios que están conectados.
 
-* **Pedidos Pendientes**: si has iniciado sesión como Administrador (usuario: **root**), aparecerá un botón a la derecha de la barra de búsqueda que al pulsarlo nos llevará a `pedidos.html`, donde podremos ver los pedidos realizados.
+* **Visualicación**: En la lista de usuarios conectados se indicará siempre con un recuadro de color verde que usuario eres tú, mientras que el resto de usuarios tendrá un recuadro azul. 
 
-![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-pedidos.gif)
-
-* **Precio de Compra**: mientras realizas el pago del pedido se indica el coste total de este. Este valor también se guarda en la base de datos y se puede ver si pulsamos el botón de la anterior mejora.
+También en el recuadro del chat los mensajes que tú envies se mostraran a la derecha con un recuadro verde y sin indicar el nombre de usuario de quien lo envía, mientras que los mensajes de otros usuarios estarán en la parte izquierda con un recuadro azul e indicando el nombre de usuario de quien ha enviado ese mensaje.
 ***
 <a name="8"></a>
 # Licencia
