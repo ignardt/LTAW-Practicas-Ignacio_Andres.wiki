@@ -6,69 +6,71 @@
 
 * [Manual de usuario](#1)
 
-  * [Servidor Web](#2)
+  * [Login](#2)
 
-  * [Front-end](#3)
+  * [Búsqueda con autocompletado](#3)
 
-* [Funcionamiento](#4)
+  * [Carrito](#4)
 
-* [Mejoras](#5)
+  * [Proceso de compra](#5)
 
-* [Licencia](#6)
+* [Funcionamiento](#6)
+
+* [Mejoras](#7)
+
+* [Licencia](#8)
 ***
 <a name="1"></a>
 # Manual de usuario
 
-El objetivo de la práctica es mejorar la aplicación web de nuestra tienda online, añadiendo diversas opciones:
+El objetivo de la práctica es mejorar la aplicación web de nuestra tienda online, la primera mejora ha consistido en crear una base de datos para la tienda llamada `tienda.json`, donde encontraremos valores relacionados con el resto de mejoras. Además, la información detallada de los productos se leera de esta base de datos. El resto de mejoras son las siguientes:
 <a name="2"></a>
 ## Login
-He implementado un botón para iniciar sesión en la página principal. Al pulsarlo te lleverá a `login.html`, donde encontramos un formulario que tenemos que rellenar con los datos establecidos en la base de datos (`tienda.json`
+He implementado un botón para iniciar sesión en la esquina superior izquierda de la página principal. Al pulsarlo te llevará a `login.html`, donde encontramos un formulario que tenemos que rellenar con los datos establecidos previamente en la base de datos (`tienda.json`). Si los datos introducidos son correctos volveremos a la página principal y el botón de iniciar sesión se sustituirá por un texto que nos indica que usuario ha iniciado sesión. Los usuarios válidos son los siguientes:
 
-###  _Servidor HTTP Básico_
-- Crea un servidor HTTP que escucha en el puerto 9090.
+* **root**:
+  *_Nombre real_: Administrador
+  *_Correo electrónico_: admin@tienda.com
+  *_Contraseña_: 1234
 
-###  _Manejo de Solicitudes_
-- Registra la URL de cada solicitud en la consola.
+* **usuario1**:
+  *_Nombre real_: Ignacio
+  *_Correo electrónico_: ignacio.andres@tienda.com
+  *_Contraseña_: 1234
 
-###  _Servir Archivos Estáticos_
-- Sirve archivos específicos según la URL:
-  - `/` sirve `index.html`.
-  - `/producto1` sirve `Productos/Producto1/producto1.html`.
-  - `/producto2` sirve `Productos/Producto2/producto2.html`.
-  - `/producto3` sirve `Productos/Producto3/producto3.html`.
-- Para otras URLs, intenta servir el archivo correspondiente a la ruta solicitada.
+Si el usuario o la contraseña no son válidos aparecerá un mensaje de error. Por último, una vez que hayamos iniciado sesión también aparecerá un botón para cerrarla.
 
-###  _Manejo de Tipos de Contenido (MIME Types)_
-- Identifica y establece el tipo de contenido adecuado (HTML, JavaScript, CSS, imágenes, etc.) basado en la extensión del archivo solicitado.
-
-###  _Manejo de Errores_
-- Si el archivo solicitado no se encuentra, sirve una página de error 404 (`error.html`).
-- Para otros errores del servidor, responde con un mensaje de error 500.
-
-###  _Registro de Actividades en la Consola_
-- Registra éxitos (`200 OK`) y errores (`404 Not Found`, `500 Internal Server Error`) en la consola para facilitar la monitorización y el diagnóstico de problemas.
 <a name="3"></a>
-## Front-end
-
-Este front-end permite a los usuarios navegar visualmente por la página principal (`index.html`) de la tienda donde encontramos el logo de la misma en la parte superior y los tres productos que hay en venta. Si pulsamos sobre cualquier producto nos permitirá acceder a una página más detallada sobre este que contiene información sobre el vinilo como el nombre, artista, género, canciones y precio. 
-
-Todas las páginas de los próductos cuenta con un archivo CSS común (`producto.css`) para mantener la misma estética en toda la página. Dentro de las páginas dedicadas a cada producto se puede volver a la página principal pulsando el logo de la tienda que se encuentra en la parte superior.
-***
+## Búsqueda con autocompletado
+He añadido en el centro de la página principal una barra de búsqueda que al escribir 3 o más caracteres te sugiere aquel producto cuyo nombre coincida con esas letras. Si pulsamos en la sugerencia y le damos al botón de **Buscar** nos llevará a la página de ese producto.
 <a name="4"></a>
+##  Carrito
+En la esquina superior derecha de la página principal ahora tenemos una imagen de un carrito que al pulsarla nos llevará a `carrito.html` donde podremos ver los productos que hayamos añadido a este y vaciar el carrito. Los productos se añaden desde las páginas específicas de cada producto al pulsar sobre el botón con la misma imagen de carrito que tenemos en la parte superior.
+<a name="5"></a>
+##  Proceso de compra
+En `carrito.html` también encontramos el botón **Finalizar Compra**, que al pulsarlo nos llevará a `checkout.html` donde tendremos que introducir nuestros datos bancarios. Una vez rellenado este formulario pulsaremos el botón **Realizar Pago** y el pedido se habrá realizado. Los pedidos finalizados se almacenarán en la base de datos (`tienda.json`).
+***
+<a name="6"></a>
 # Funcionamiento
 
 Para poner en marcha la aplicación, sigue estos pasos:
 
 1. Instala `node.js` en tu ordenador.
-2. Descarga el contenido de la carpeta [P1](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P1) del repositorio 
-3. Abre un terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
+2. Descarga el contenido de la carpeta [P2](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P2) del repositorio 
+3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
 4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 ***
-<a name="5"></a>
-# Mejora
+<a name="7"></a>
+# Mejoras
 
-He añadido el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+* **Contraseña**: como ya hemos visto en la explicación de la función de Login, a parte de introducir el nombre de usuario para iniciar sesión también es necesario introducir su contraseña correspondiente para que el inicio de sesión de realice con éxito.
+
+* **Control de Stock**: he añadido un control de stock para que no puedas añadir un producto al carrito si su stock es de 0.
+
+* **Pedidos Pendientes**: si has iniciado sesión como Administrador (usuario: **root**), aparecerá un botón a la derecha de la barra de búsqueda que al pulsarlo nos llevará a `pedidos.html`, donde podremos ver los pedidos realizados.
+
+* **Precio de Compra**: mientras realizas el pago del pedido se indica el coste total de este. Este valor también se guarda en la base de datos y se puede ver si pulsamos el botón de la anterior mejora.
 ***
-<a name="6"></a>
+<a name="8"></a>
 # Licencia
 ![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P0/licencia.png)
