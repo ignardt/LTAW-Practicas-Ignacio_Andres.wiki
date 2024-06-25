@@ -1,4 +1,5 @@
 # Documentación de mi Tienda Online
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P1/Wiki/Captura-tienda.jpg)
 ***
 
 # ÍNDICE 
