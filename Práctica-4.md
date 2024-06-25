@@ -1,5 +1,5 @@
 # Documentación de mi Electron App
-
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P4/Wiki/Captura.jpg)
 ***
 
 # ÍNDICE 
