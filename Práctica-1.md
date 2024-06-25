@@ -1,7 +1,7 @@
 # Documentación de mi Tienda Online
 ***
 
-## ÍNDICE 
+# ÍNDICE 
 
 * [Manual de usuario](#1)
 
@@ -9,11 +9,11 @@
 
   * [Front-end](#3)
 
-* [Funcionamiento](#DT)
+* [Funcionamiento](#4)
 
-* [Mejoras](#Enlaces)
+* [Mejoras](#5)
 
-* [Licencia](#Licencia)
+* [Licencia](#6)
 ***
 <a name="1"></a>
 # Manual de usuario
@@ -51,3 +51,13 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
 Este front-end permite a los usuarios navegar visualmente por la página principal (`index.html`) de la tienda donde encontramos el logo de la misma en la parte superior y los tres productos que hay en venta. Si pulsamos sobre cualquier producto nos permitirá acceder a una página más detallada sobre este que contiene información sobre el vinilo como el nombre, artista, género, canciones y precio. 
 
 Todas las páginas de los próductos cuenta con un archivo CSS común (`producto.css`) para mantener la misma estética en toda la página. Dentro de las páginas dedicadas a cada producto se puede volver a la página principal pulsando el logo de la tienda que se encuentra en la parte superior.
+***
+<a name="4"></a>
+# Funcionamiento
+
+Para poner en marcha la aplicación, sigue estos pasos:
+
+1. Instala `node.js` en tu ordenador.
+2. Descarga el contenido de la carpeta P1 del repositorio 
+3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
+4. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
