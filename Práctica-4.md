@@ -25,6 +25,8 @@ Para poner en marcha la aplicación, sigue estos pasos:
 1. Instala `node.js` en tu ordenador.
 2. Descarga el contenido de la carpeta [P4](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P4) del repositorio 
 3. Abre una terminal en la carpeta descargada y descarga las dependencias.
+
+```npm install express http socket.io electron qrcode```
 4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 ***
 <a name="3"></a>
