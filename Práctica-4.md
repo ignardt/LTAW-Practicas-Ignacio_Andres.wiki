@@ -26,7 +26,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 2. Descarga el contenido de la carpeta [P4](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P4) del repositorio 
 3. Abre una terminal en la carpeta descargada y descarga las dependencias.
 
-```html
+
 <div style="position: relative; display: inline-block;">
     <pre id="code-block" style="display: inline-block; padding: 10px; background-color: #2d2d2d; color: white; border-radius: 5px;">npm install express http socket.io electron qrcode</pre>
     <button onclick="copyToClipboard()" style="position: absolute; right: 5px; top: 5px; padding: 5px 10px; border: none; border-radius: 3px; background-color: #4CAF50; color: white; cursor: pointer;">Copy</button>
