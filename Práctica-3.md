@@ -30,10 +30,22 @@ El objetivo de esta práctica es realizar una aplicación Web de Chat que permit
 
 <a name="3"></a>
 ## Servidor
+El archivo `server.js` gestiona la lógica del servidor para una aplicación de chat en tiempo real. Sus funciones principales son:
 
+1. **Configuración del servidor**: Utiliza Express para servir archivos estáticos y crea un servidor HTTP con Socket.IO para manejar las conexiones de los clientes.
+2. **Gestión de usuarios**: Mantiene un registro de los usuarios conectados y sus identificadores de socket.
+3. **Manejo de conexiones y desconexiones**: Escucha los eventos de conexión y desconexión de los usuarios, actualizando la lista de usuarios conectados y enviando mensajes de bienvenida o despedida.
+4. **Recepción y retransmisión de mensajes**: Escucha los mensajes enviados por los usuarios y los retransmite a todos los clientes conectados.
+5. **Comandos del chat**: Maneja comandos específicos enviados por los usuarios, como `/help`, `/list`, `/hello`, y `/date`, proporcionando respuestas adecuadas.
 <a name="4"></a>
 ## Cliente
+El archivo `chat.js` gestiona la interfaz de usuario y la interacción del cliente en una aplicación de chat en tiempo real. Se encarga de:
 
+1. **Conexión con el servidor**: Inicializa la conexión con el servidor mediante Socket.IO y almacena el ID del socket del cliente.
+2. **Ingreso al chat**: Permite a los usuarios ingresar al chat con un nombre de usuario, oculta la pantalla de inicio y muestra el contenedor del chat.
+3. **Recepción de mensajes**: Escucha los mensajes entrantes del servidor y los muestra en la interfaz del usuario, clasificándolos como mensajes propios, de otros usuarios o del servidor.
+4. **Actualización de la lista de usuarios**: Actualiza la lista de usuarios conectados en la interfaz cada vez que hay un cambio en los usuarios conectados.
+5. **Envío de mensajes**: Envía mensajes al servidor cuando el usuario envía uno desde la interfaz.
 <a name="5"></a>
 # Front-end
 
