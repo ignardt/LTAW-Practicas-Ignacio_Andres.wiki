@@ -70,4 +70,4 @@ He añadido el recurso /ls, que es una puerta trasera. Al solicitarse este recur
 ***
 <a name="6"></a>
 # Licencia
-
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P0/licencia.png)
