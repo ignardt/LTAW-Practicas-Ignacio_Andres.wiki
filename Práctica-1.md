@@ -67,3 +67,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 # Mejora
 
 He añadido el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+***
+<a name="6"></a>
+# Licencia
+
