@@ -19,9 +19,10 @@
 <a name="1"></a>
 # Manual de usuario
 
-El objetivo de la práctica es realizar una aplicación web de una tienda online, en mi caso Rhythm Records que es una tienda de vinilos clásicos. La práctica cuenta con una interfaz visible al usuario (front-end), y un servidor web (back-end)
+El objetivo de la práctica es mejorar la aplicación web de nuestra tienda online, añadiendo diversas opciones:
 <a name="2"></a>
-## Servidor Web
+## Login
+He implementado un botón para iniciar sesión en la página principal. Al pulsarlo te lleverá a `login.html`, donde encontramos un formulario que tenemos que rellenar con los datos establecidos en la base de datos (`tienda.json`
 
 ###  _Servidor HTTP Básico_
 - Crea un servidor HTTP que escucha en el puerto 9090.
