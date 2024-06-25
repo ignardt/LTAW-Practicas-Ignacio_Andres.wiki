@@ -31,10 +31,12 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
 
 ###  _Servir Archivos Estáticos_
 - Sirve archivos específicos según la URL:
+
   - `/` sirve `index.html`.
   - `/producto1` sirve `Productos/Producto1/producto1.html`.
   - `/producto2` sirve `Productos/Producto2/producto2.html`.
   - `/producto3` sirve `Productos/Producto3/producto3.html`.
+
 - Para otras URLs, intenta servir el archivo correspondiente a la ruta solicitada.
 
 ###  _Manejo de Tipos de Contenido (MIME Types)_
