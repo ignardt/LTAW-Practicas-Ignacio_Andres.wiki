@@ -51,7 +51,7 @@ Si el usuario o la contraseña no son válidos aparecerá un mensaje de error. P
 ## Búsqueda con autocompletado
 He añadido en el centro de la página principal una barra de búsqueda que al escribir 3 o más caracteres te sugiere aquel producto cuyo nombre coincida con esas letras. Si pulsamos en la sugerencia y le damos al botón de **Buscar** nos llevará a la página de ese producto.
 
-![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-login.barra)
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-barra.gif)
 <a name="4"></a>
 ##  Carrito
 En la esquina superior derecha de la página principal ahora tenemos una imagen de un carrito que al pulsarla nos llevará a `carrito.html` donde podremos ver los productos que hayamos añadido a este y vaciar el carrito. Los productos se añaden desde las páginas específicas de cada producto al pulsar sobre el botón con la misma imagen de carrito que tenemos en la parte superior.
