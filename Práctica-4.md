@@ -25,7 +25,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 1. Instala `node.js` en tu ordenador.
 2. Descarga el contenido de la carpeta [P4](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P4) del repositorio 
 3. Abre una terminal en la carpeta descargada y descarga las dependencias: `npm install express http socket.io electron qrcode`
-4. Por último, escribe en un terminal `npm run server` para iniciar el servidor y en otro terminal `npm start` para abrir directamente Electron. Si quieres acceder al chat solo tienes que copiar la URL indica en la aplicación y buscarla en el navegador.
+4. Por último, escribe en un terminal `npm run server` para iniciar el servidor y en otro terminal `npm start` para abrir directamente Electron. Si quieres acceder al chat solo tienes que copiar la URL indicada en la aplicación y buscarla en el navegador.
 ***
 <a name="3"></a>
 # Mejoras
