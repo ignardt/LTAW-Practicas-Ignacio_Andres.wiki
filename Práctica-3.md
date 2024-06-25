@@ -1,5 +1,5 @@
 # Documentación de mi Chat Online
-
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P3/Wiki/Captura.jpg)
 ***
 
 # ÍNDICE 
@@ -75,12 +75,10 @@ Para poner en marcha la aplicación, sigue estos pasos:
 * **Sonido**: cuando recibas un mensaje se emitirá un sonido de notificación.
 
 * **Nicknames**: antes de entrar al chat podrás elegir el nombre de usuario que quieres tener.
-
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P3/Wiki/Captura2.jpg)
 * **Usuarios conectados**: en la parte izquierda de la pantalla se muestra una lista de todos los usuarios que están conectados.
 
-* **Visualicación**: En la lista de usuarios conectados se indicará siempre con un recuadro de color verde que usuario eres tú, mientras que el resto de usuarios tendrá un recuadro azul. 
-
-También en el recuadro del chat los mensajes que tú envies se mostraran a la derecha con un recuadro verde y sin indicar el nombre de usuario de quien lo envía, mientras que los mensajes de otros usuarios estarán en la parte izquierda con un recuadro azul e indicando el nombre de usuario de quien ha enviado ese mensaje.
+* **Visualicación**: En la lista de usuarios conectados se indicará siempre con un recuadro de color verde que usuario eres tú, mientras que el resto de usuarios tendrá un recuadro azul. También en el recuadro del chat los mensajes que tú envies se mostraran a la derecha con un recuadro verde y sin indicar el nombre de usuario de quien lo envía, mientras que los mensajes de otros usuarios estarán en la parte izquierda con un recuadro azul e indicando el nombre de usuario de quien ha enviado ese mensaje.
 ***
 <a name="8"></a>
 # Licencia
