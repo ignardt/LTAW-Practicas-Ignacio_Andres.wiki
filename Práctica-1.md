@@ -22,13 +22,13 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
 <a name="2"></a>
 ## Servidor Web
 
-###  Servidor HTTP Básico
+###  _Servidor HTTP Básico_
 - Crea un servidor HTTP que escucha en el puerto 9090.
 
-###  Manejo de Solicitudes
+###  _Manejo de Solicitudes_
 - Registra la URL de cada solicitud en la consola.
 
-###  Servir Archivos Estáticos
+###  _Servir Archivos Estáticos_
 - Sirve archivos específicos según la URL:
   - `/` sirve `index.html`.
   - `/producto1` sirve `Productos/Producto1/producto1.html`.
@@ -36,14 +36,14 @@ El objetivo de la práctica es realizar una aplicación web de una tienda online
   - `/producto3` sirve `Productos/Producto3/producto3.html`.
 - Para otras URLs, intenta servir el archivo correspondiente a la ruta solicitada.
 
-###  Manejo de Tipos de Contenido (MIME Types)
+###  _Manejo de Tipos de Contenido (MIME Types)_
 - Identifica y establece el tipo de contenido adecuado (HTML, JavaScript, CSS, imágenes, etc.) basado en la extensión del archivo solicitado.
 
-###  Manejo de Errores
+###  _Manejo de Errores_
 - Si el archivo solicitado no se encuentra, sirve una página de error 404 (`error.html`).
 - Para otros errores del servidor, responde con un mensaje de error 500.
 
-###  Registro de Actividades en la Consola
+###  _Registro de Actividades en la Consola_
 - Registra éxitos (`200 OK`) y errores (`404 Not Found`, `500 Internal Server Error`) en la consola para facilitar la monitorización y el diagnóstico de problemas.
 <a name="3"></a>
 ## Front-end
