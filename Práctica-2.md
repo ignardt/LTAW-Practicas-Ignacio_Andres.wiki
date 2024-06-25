@@ -50,12 +50,18 @@ Si el usuario o la contraseña no son válidos aparecerá un mensaje de error. P
 <a name="3"></a>
 ## Búsqueda con autocompletado
 He añadido en el centro de la página principal una barra de búsqueda que al escribir 3 o más caracteres te sugiere aquel producto cuyo nombre coincida con esas letras. Si pulsamos en la sugerencia y le damos al botón de **Buscar** nos llevará a la página de ese producto.
+
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-login.barra)
 <a name="4"></a>
 ##  Carrito
 En la esquina superior derecha de la página principal ahora tenemos una imagen de un carrito que al pulsarla nos llevará a `carrito.html` donde podremos ver los productos que hayamos añadido a este y vaciar el carrito. Los productos se añaden desde las páginas específicas de cada producto al pulsar sobre el botón con la misma imagen de carrito que tenemos en la parte superior.
+
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-carrito.gif)
 <a name="5"></a>
 ##  Proceso de compra
 En `carrito.html` también encontramos el botón **Finalizar Compra**, que al pulsarlo nos llevará a `checkout.html` donde tendremos que introducir nuestros datos bancarios. Una vez rellenado este formulario pulsaremos el botón **Realizar Pago** y el pedido se habrá realizado. Los pedidos finalizados se almacenarán en la base de datos (`tienda.json`).
+
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-pago.gif)
 ***
 <a name="6"></a>
 # Funcionamiento
@@ -74,7 +80,11 @@ Para poner en marcha la aplicación, sigue estos pasos:
 
 * **Control de Stock**: he añadido un control de stock para que no puedas añadir un producto al carrito si su stock es de 0.
 
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-stock.gif)
+
 * **Pedidos Pendientes**: si has iniciado sesión como Administrador (usuario: **root**), aparecerá un botón a la derecha de la barra de búsqueda que al pulsarlo nos llevará a `pedidos.html`, donde podremos ver los pedidos realizados.
+
+![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P2/Wiki/Video-pedidos.gif)
 
 * **Precio de Compra**: mientras realizas el pago del pedido se indica el coste total de este. Este valor también se guarda en la base de datos y se puede ver si pulsamos el botón de la anterior mejora.
 ***
