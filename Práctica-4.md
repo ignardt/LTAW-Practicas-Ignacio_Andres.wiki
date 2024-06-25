@@ -32,18 +32,6 @@ Para poner en marcha la aplicación, sigue estos pasos:
     <button onclick="copyToClipboard()" style="position: absolute; right: 5px; top: 5px; padding: 5px 10px; border: none; border-radius: 3px; background-color: #4CAF50; color: white; cursor: pointer;">Copy</button>
 </div>
 
-<script>
-function copyToClipboard() {
-  const codeBlock = document.getElementById('code-block');
-  const range = document.createRange();
-  range.selectNode(codeBlock);
-  window.getSelection().removeAllRanges(); 
-  window.getSelection().addRange(range);
-  document.execCommand('copy');
-  window.getSelection().removeAllRanges();
-  alert('Código copiado al portapapeles');
-}
-</script>
 
 4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 ***
@@ -56,4 +44,15 @@ function copyToClipboard() {
 # Licencia
 ![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P0/licencia.png)
 
-
+<script>
+function copyToClipboard() {
+  const codeBlock = document.getElementById('code-block');
+  const range = document.createRange();
+  range.selectNode(codeBlock);
+  window.getSelection().removeAllRanges(); 
+  window.getSelection().addRange(range);
+  document.execCommand('copy');
+  window.getSelection().removeAllRanges();
+  alert('Código copiado al portapapeles');
+}
+</script>
