@@ -29,14 +29,20 @@ El objetivo de la práctica es mejorar la aplicación web de nuestra tienda onli
 He implementado un botón para iniciar sesión en la esquina superior izquierda de la página principal. Al pulsarlo te llevará a `login.html`, donde encontramos un formulario que tenemos que rellenar con los datos establecidos previamente en la base de datos (`tienda.json`). Si los datos introducidos son correctos volveremos a la página principal y el botón de iniciar sesión se sustituirá por un texto que nos indica que usuario ha iniciado sesión. Los usuarios válidos son los siguientes:
 
 * **root**:
-  *_Nombre real_: Administrador
-  *_Correo electrónico_: admin@tienda.com
-  *_Contraseña_: 1234
+
+  * **Nombre real**: Administrador
+
+  * **Correo electrónico**: admin@tienda.com
+
+  * **Contraseña**: 1234
 
 * **usuario1**:
-  *_Nombre real_: Ignacio
-  *_Correo electrónico_: ignacio.andres@tienda.com
-  *_Contraseña_: 1234
+
+  * **Nombre real**: Ignacio
+
+  * **Correo electrónico**: ignacio.andres@tienda.com
+
+  * **Contraseña**: 1234
 
 Si el usuario o la contraseña no son válidos aparecerá un mensaje de error. Por último, una vez que hayamos iniciado sesión también aparecerá un botón para cerrarla.
 
