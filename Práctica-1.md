@@ -58,6 +58,6 @@ Todas las páginas de los próductos cuenta con un archivo CSS común (`producto
 Para poner en marcha la aplicación, sigue estos pasos:
 
 1. Instala `node.js` en tu ordenador.
-2. Descarga el contenido de la carpeta P1 del repositorio 
-3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
+2. Descarga el contenido de la carpeta [P1](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P1) del repositorio 
+3. Abre un terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
 4. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
