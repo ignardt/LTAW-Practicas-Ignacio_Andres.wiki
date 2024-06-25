@@ -54,5 +54,3 @@ function copyToClipboard() {
 <a name="4"></a>
 # Licencia
 ![](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/blob/main/P0/licencia.png)
-
-
