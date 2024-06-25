@@ -60,4 +60,4 @@ Para poner en marcha la aplicación, sigue estos pasos:
 1. Instala `node.js` en tu ordenador.
 2. Descarga el contenido de la carpeta [P1](https://github.com/ignardt/LTAW-Practicas-Ignacio_Andres/tree/main/P1) del repositorio 
 3. Abre un terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
-4. Por último, 4. una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
+4. Por último, una vez que la terminal muestre el mensaje `Server running at http://localhost:9090`, abre tu navegador y visita la dirección indicada.
