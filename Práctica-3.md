@@ -30,7 +30,7 @@ El objetivo de esta práctica es realizar una aplicación Web de Chat que permit
 
 <a name="3"></a>
 ## Servidor
-El archivo `server.js` gestiona la lógica del servidor para una aplicación de chat en tiempo real. Sus funciones principales son:
+El archivo `server.js` gestiona la lógica del servidor para una aplicación de chat en tiempo real. Las dependencias necesarias incluyen `socket.io`, `http` y `express`. Sus funciones principales son:
 
 1. **Configuración del servidor**: Utiliza Express para servir archivos estáticos y crea un servidor HTTP con Socket.IO para manejar las conexiones de los clientes.
 2. **Gestión de usuarios**: Mantiene un registro de los usuarios conectados y sus identificadores de socket.
