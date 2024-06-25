@@ -46,9 +46,12 @@ El archivo `chat.js` gestiona la interfaz de usuario y la interacción del clien
 3. **Recepción de mensajes**: Escucha los mensajes entrantes del servidor y los muestra en la interfaz del usuario, clasificándolos como mensajes propios, de otros usuarios o del servidor.
 4. **Actualización de la lista de usuarios**: Actualiza la lista de usuarios conectados en la interfaz cada vez que hay un cambio en los usuarios conectados.
 5. **Envío de mensajes**: Envía mensajes al servidor cuando el usuario envía uno desde la interfaz.
+***
 <a name="5"></a>
 # Front-end
 
+Al cargar la página nos aparece un formulario para introducir el nombre de usuario que queremos tener. Una vez introducido ya nos muestra la página principal que consta del logo en la parte superior, un recuadro en la parte izquierda que muestra los usuarios conectados y por último, un recuadro en la parte derecha donde se muestran los mensajes del chat.
+***
 <a name="6"></a>
 # Funcionamiento
 
